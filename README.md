@@ -57,7 +57,7 @@ Run the companion R analysis of the included synthetic example:
 ```sh
 Rscript R/analyze.R
 ```
-Requires R with survival. The R script compares Cox HR, confidence interval and log-rank p with Python estimates and prints a proportional-hazards diagnostic. In SAS 9.4 / SAS Studio, open sas/analyze.sas, set the repository path and run; PROC LIFETEST and PROC PHREG analyze the same CSV. R and SAS were unavailable in the local Python execution environment; their fresh runtime validation remains pending. GitHub Actions is configured for Python and R.
+Requires R with survival. The R script compares Cox HR, confidence interval and log-rank p with Python estimates and prints a proportional-hazards diagnostic. In SAS 9.4 / SAS Studio, open sas/analyze.sas, set the repository path and run; PROC LIFETEST and PROC PHREG analyze the same CSV. R and SAS were unavailable in the local Python execution environment. The GitHub Actions Python and R checks subsequently passed on implementation commit 016ae41 ([workflow run](https://github.com/Abizmorsh/Clinical-Trial-Design-Simulation/actions/runs/50084202304)), including the R-versus-Python example comparison. SAS runtime validation remains pending.
 
 ## Files
 
