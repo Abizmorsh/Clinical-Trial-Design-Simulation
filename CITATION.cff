@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If using this synthetic educational research software, please cite this repository."
+title: "Clinical Trial Design and Simulation"
+type: software
+authors:
+  - family-names: Garuba
+    given-names: Moshood A.
+repository-code: "https://github.com/Abizmorsh/Clinical-Trial-Design-Simulation"
+keywords:
+  - biostatistics
+  - randomized trial
+  - survival analysis
+  - statistical power
+  - Monte Carlo simulation

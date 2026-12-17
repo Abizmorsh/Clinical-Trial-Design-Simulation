@@ -1,0 +1,2 @@
+alpha,target_power,design_hr,control_median_months,accrual_months,followup_months,dropout_probability_12m,required_events,event_probability_control,event_probability_treatment,total_n,expected_events
+0.05,0.8,0.7,12.0,18.0,12.0,0.05,247,0.6646925968923696,0.5410901800261724,410,247.18546926830112

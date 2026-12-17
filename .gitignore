@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+.Rhistory
+.RData
+.Rproj.user/
+*.sas7bdat
+*.log
